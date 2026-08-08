@@ -1,0 +1,8 @@
+package com.romangofman.orderpipeline.fulfillment.domain;
+
+import org.springframework.data.jpa.repository.JpaRepository;
+
+import java.util.UUID;
+
+public interface FulfillmentRepository extends JpaRepository<Fulfillment, UUID> {
+}

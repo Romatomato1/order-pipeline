@@ -1,0 +1,5 @@
+rootProject.name = 'order-pipeline'
+
+include 'common'
+include 'order-service'
+include 'fulfillment-service'
